@@ -218,7 +218,10 @@ int main()
 			int gy=rnd()%4+1;
 			char q=gy+'0';
 			name[6]=q;
-			name[7]='\0';
+			int gz=rnd()%25+1;
+			char d=gz+'A';
+			name[7]='d';
+			name[8]='\0';
 			string cd("Your current default name is: ");
 			pr(cd);
 			printf("%s\n",name);
@@ -346,7 +349,7 @@ int main()
 		Af:
 		if(e==5)
 		{
-			string e6("Input the decrease time(the less is 10,the most is 30)\n");
+			string e6("Input the decrease score time(the less is 10 ticks,the most is 30 ticks)\n");
 			pr(e6);
 			cin>>rg;
 			if(rg<10||rg>30)
