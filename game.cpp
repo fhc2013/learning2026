@@ -220,7 +220,7 @@ int main()
 			name[6]=q;
 			int gz=rnd()%25+1;
 			char d=gz+'A';
-			name[7]='d';
+			name[7]=d;
 			name[8]='\0';
 			string cd("Your current default name is: ");
 			pr(cd);
