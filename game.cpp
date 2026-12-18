@@ -294,7 +294,10 @@ int main()
 	bool wlog=true;
 	int wl=MessageBox(NULL,"Do you want to write this play to the log?","Write log",MB_YESNO);
 	if(wl==IDNO) wlog=false;
-	int qry=MessageBox(NULL,"Do You Want To Use Default Keys?\n(a for left,d for right,q for quit and f for jump,s for display set,range is 20)","Settings",MB_YESNO);
+	int qry;
+	if(e==5) qry=MessageBox(NULL,"Do You Want To Use Default Keys?\n(a for left,d for right,q for quit and f for jump,s for display set,range is 20)","Settings",MB_YESNO);
+	else
+	qry=MessageBox(NULL,"Do You Want To Use Default Keys?\n(a for left,d for right,q for quit and f for jump,s for display set)","Settings",MB_YESNO);
 	if(qry==IDYES)
 	{
 		def=true;
